@@ -1,7 +1,7 @@
 import os
 
-# First draft of the entry.
-ENTRY = "Bitcoin closes Friday at $47,000 because options expiry hedging pressures spot."
+# Sharpened draft: concrete details added.
+ENTRY = "Bitcoin closes Friday, Dec 18 at $46,900: quarterly options expiry hedging into thin holiday liquidity pulls spot lower."
 
 
 def main():
